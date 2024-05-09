@@ -1,3 +1,49 @@
+## Entries
+***
+`version` - Float
+\
+the config file version (DO NOT EDIT)
+
+`lang` - String
+\
+language for the DirectionHUD server to use
+\
+Options: en_us
+
+`online-mode` - Boolean
+\
+toggles if the PlayerData file system should use a UUID system or a Name based system
+
+`max-color-presets` - Integer
+\
+the max amount of custom color presets a player can store at a time
+
+### location
+`max-y`, `max-xz`
+\
+the max coordinate constraints for DirectionHUD locations (both positive and negative)
+
+### hud
+`editing`
+\
+a
+
+`loop-ticks`
+\
+a
+
+### destination
+`saving`
+\
+a
+`max-saved`
+\
+a
+`global`
+\
+a
+### 
+
 ```json
 {
   // the config version (DO NOT EDIT)
@@ -39,7 +85,7 @@
     // cool down for social commands, to stop spamming of certain commands
     "cooldown": 10 
   },
-  // the max amount of custom color presets a player can store at a time
+  
   "max-color-presets": 14 
 }
 ```
