@@ -1,5 +1,5 @@
 ## Entries
-***
+
 `version` - Float  
 the config file version (DO NOT EDIT)  
 
@@ -8,16 +8,21 @@ language for the DirectionHUD server to use
 Options: en_us  
 
 `online-mode` - Boolean  
-toggles if the PlayerData file system should use a UUID system or a Name based system  
+toggles if the PlayerData file system should use a UUID system or a name based system  
+
+`location` - [Location](https://github.com/Oth3r/DirectionHUD/wiki/config.json#lastdeath)  
+configures DirectionHUD location settings   
 
 `max-color-presets` - Integer  
 the max amount of custom color presets a player can store at a time  
 
 ### location
+
 `max-y`, `max-xz` - Integer  
 the max coordinate constraints for DirectionHUD locations (both positive and negative)  
 
 ### hud
+
 `editing`  
 a  
 
@@ -25,27 +30,34 @@ a
 a  
 
 ### destination
+
 `saving`  
 a  
+
 `max-saved`  
 a  
+
 `global`  
 a  
+
 `loops-ticks`  
 a  
 
 ### lastdeath
 `saving`  
 a  
+
 `max-deaths`  
 
 ### social
 `enabled`  
 a  
+
 `cooldown`  
 a
 
-
+***
+## Default File
 ```json
 {
   // the config version (DO NOT EDIT)
