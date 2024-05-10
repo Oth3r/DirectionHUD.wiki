@@ -10,8 +10,11 @@ Options: en_us
 `online-mode` - Boolean  
 toggles if the PlayerData file system should use a UUID system or a name based system  
 
-`location` - [Location](https://github.com/Oth3r/DirectionHUD/wiki/config.json#lastdeath)  
+`location` - [Location](https://github.com/Oth3r/DirectionHUD/wiki/config.json#location)  
 configures DirectionHUD location settings   
+
+`hud` - [Location](https://github.com/Oth3r/DirectionHUD/wiki/config.json#hud)  
+configures DirectionHUD hud settings   
 
 `max-color-presets` - Integer  
 the max amount of custom color presets a player can store at a time  
