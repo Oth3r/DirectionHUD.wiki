@@ -1,4 +1,4 @@
-## Entries
+# `config.json` Entries
 
 `version` - Float  
 the config file version (DO NOT EDIT)  
@@ -13,11 +13,21 @@ toggles if the PlayerData file system should use a UUID system or a name based s
 `location` - [Location](https://github.com/Oth3r/DirectionHUD/wiki/config.json#location)  
 configures DirectionHUD location settings   
 
-`hud` - [Location](https://github.com/Oth3r/DirectionHUD/wiki/config.json#hud)  
-configures DirectionHUD hud settings   
+`hud` - [HUD](https://github.com/Oth3r/DirectionHUD/wiki/config.json#hud)  
+configures hud settings   
+
+`destination` - [Destination](https://github.com/Oth3r/DirectionHUD/wiki/config.json#destination)  
+configures destination settings   
+
+`social` - [Social](https://github.com/Oth3r/DirectionHUD/wiki/config.json#social)  
+configures social settings   
 
 `max-color-presets` - Integer  
 the max amount of custom color presets a player can store at a time  
+
+
+# Custom Entry Types
+
 
 ### location
 
@@ -25,84 +35,79 @@ the max amount of custom color presets a player can store at a time
 the max coordinate constraints for DirectionHUD locations (both positive and negative)  
 
 ### hud
+`editing` - Boolean  
+toggles the `/hud` command  
 
-`editing`  
-a  
+`loop-ticks` - Integer  
+how fast the HUD refreshes, in ticks  
 
-`loop-ticks`  
-a  
+
 
 ### destination
+`saving` - Boolean  
+toggles the saving system for destinations  
 
-`saving`  
-a  
+`max-saved` - Integer  
+the max amount of saved destinations per player  
 
-`max-saved`  
-a  
+`global` - Boolean  
+toggles the global destination system, a list of destinations that players can access on the server  
 
-`global`  
-a  
+`lastdeath` - [Lastdeath](https://github.com/Oth3r/DirectionHUD/wiki/config.json#lastdeath)  
+configures death saving system   
 
-`loops-ticks`  
-a  
+`loops-ticks` - Integer  
+how fast the destination logic runs, in ticks (20 recommended)  
+
+
 
 ### lastdeath
-`saving`  
-a  
+`saving` - Boolean  
+toggles the logging of death locations  
 
-`max-deaths`  
+`max-deaths` - Integer  
+the max amount of death locations stored per player  
+
+
 
 ### social
-`enabled`  
-a  
+`enabled` - Boolean  
+toggles DirectionHUD social commands  
 
-`cooldown`  
-a
+`cooldown` - Integer  
+the cooldown for sending a social command
+
+
 
 ***
 ## Default File
 ```json
 {
-  // the config version (DO NOT EDIT)
   "version": 1.6, 
-  // language for the DirectionHUD server to use, currently supported languages: en_us
   "lang": "en_us", 
   "location": {
-    // the max coordinate constraints for DirectionHUD locations (both positive and negative)
     "max-y": 512, 
     "max-xz": 30000000
   },
-  // if the PlayerData file system should use a UUID system or a Name based system
   "online-mode": true, 
   "hud": {
-    // toggles the /hud command
     "editing": true, 
-    // how fast the HUD logic should refresh (in ticks
     "loop-ticks": 1 
   },
   "destination": {
-    // toggles destination saving, if disabled, cant view local saved destinations
     "saving": true, 
-    // the max amount of saved destinations
     "max-saved": 50, 
-    // toggles the global destination system that all players can view
     "global": true, 
     "lastdeath": {
-      // toggles global death logging
       "saving": true, 
-      // max amount of deaths to store per player
       "max-deaths": 4 
     },
-    // how fast destination logic should be run (in ticks) (20 recommended)
     "loop-ticks": 20 
   },
   "social": {
-    // toggles DirectionHUD social features, like tracking, destination sending, and the inbox
     "enabled": true, 
-    // cool down for social commands, to stop spamming of certain commands
     "cooldown": 10 
   },
-  
   "max-color-presets": 14 
 }
 ```
