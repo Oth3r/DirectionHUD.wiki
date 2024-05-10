@@ -1,4 +1,4 @@
-# `config.json` Entries
+# Base Entries
 
 `version` - Float  
 the config file version (DO NOT EDIT)  
