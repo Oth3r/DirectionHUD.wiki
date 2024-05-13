@@ -93,7 +93,7 @@ the dimension id
 the amount of blocks for the ratio part  
 
 ***
-## Default File (Fabric)
+# Default File (Fabric)
 ```json
 {
   "version": 1.0,
