@@ -105,6 +105,97 @@ hex color for the HUD style
 
 `rainbow` - Boolean  
 
+## Destination Entry
+`saved` - List<[Dest](https://github.com/Oth3r/DirectionHUD/wiki/playerdata.json#dest)>  
+list of saved destinations   
+
+`dest` - [Loc](https://github.com/Oth3r/DirectionHUD/wiki/playerdata.json#loc)  
+currently set destination   
+
+`lastdeath` - List<[Loc](https://github.com/Oth3r/DirectionHUD/wiki/playerdata.json#loc)>  
+list of last player deaths  
+
+`setting` - [Setting](https://github.com/Oth3r/DirectionHUD/wiki/playerdata.json#setting-1)  
+destination setting configuration   
+
+
+### setting
+`ylevel` - Boolean  
+if the current destination matches the player's y-level or not  
+
+`autoclear` - Boolean  
+if the destination automatically clears due to certain events  
+
+`autoclear_rad` - Integer  
+the radius of AutoClear when reaching the destination  
+
+`autoconvert` - Boolean  
+if the destination should automatically try to convert to the dimension that the player changes into  
+
+`features` - [Features](https://github.com/Oth3r/DirectionHUD/wiki/playerdata.json#features)  
+destination feature settings   
+
+`particles` - [Particles](https://github.com/Oth3r/DirectionHUD/wiki/playerdata.json#particles)  
+destination particle settings   
+
+
+#### features
+`track` - Boolean  
+toggles the player tracking feature  
+
+`track_request_mode` - Enum  
+the request mode, instant to bypass the request system  
+Options: `instant`, `request`  
+
+`send` - Boolean  
+toggles the destination sending system  
+
+`lastdeath` - Boolean  
+toggles logging deaths per player  
+
+
+#### particles
+`dest` - Boolean  
+toggles particles at the destination  
+
+`dest_color` - String  
+particle color, as HEX  
+
+`line` - Boolean  
+toggles particles leading to the destination  
+
+`line_color` - String  
+particle color, as HEX  
+
+`tracking` - Boolean  
+toggles particles leading to the tracked player  
+
+`tracking_color` - String  
+particle color, as HEX  
+
+
+### Loc
+`x` - Integer  
+`y` - Integer  
+`z` - Integer  
+`dimension` - String  
+
+
+### Dest
+`name` - String  
+`color` - String  
+HEX color string  
+`x` - Integer  
+`y` - Integer  
+`z` - Integer  
+`dimension` - String  
+
+
+## Color Preset
+`name` - String  
+`color` - String  
+HEX color string  
+
 
 ***
 ## Default PlayerData File
