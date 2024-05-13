@@ -97,7 +97,7 @@ the cooldown for sending a social command
   "destination": {
     "saving": true, 
     "max-saved": 50, 
-    "global": true, 
+    "global": false, 
     "lastdeath": {
       "saving": true, 
       "max-deaths": 4 
