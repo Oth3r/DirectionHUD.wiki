@@ -13,7 +13,7 @@ everything to do with destinations
 list of all dimension conversions, enabling AutoConvert support between the dimensions   
 
 `inbox` - List<>  
-list of all inbox, **editing currently unsupported**   
+list of all inbox entries, **editing currently unsupported**   
 
 
 # Custom Entry Types
@@ -177,6 +177,7 @@ particle color, as HEX
 ### Loc
 `x` - Integer  
 `y` - Integer  
+Optional  
 `z` - Integer  
 `dimension` - String  
 
@@ -187,6 +188,7 @@ particle color, as HEX
 HEX color string  
 `x` - Integer  
 `y` - Integer  
+Optional  
 `z` - Integer  
 `dimension` - String  
 
